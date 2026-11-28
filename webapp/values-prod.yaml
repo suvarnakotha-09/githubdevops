@@ -1,0 +1,12 @@
+replicaCount: 3
+
+config:
+  appEnv: production
+  message: "Helm Upgrade Successful"
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 64Mi
+  limits:
+    memory: 256Mi
