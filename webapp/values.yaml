@@ -1,8 +1,8 @@
 replicaCount: 2
 
 image:
-  repository: devops-app
-  tag: "1.0"
+  repository: ghcr.io/suvarnakotha-09/devops-cicd-lab
+  tag: "sha-cf2a797"
   pullPolicy: IfNotPresent
 
 service:
