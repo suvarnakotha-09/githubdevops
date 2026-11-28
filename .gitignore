@@ -3,3 +3,12 @@ __pycache__/
 .env
 *.pem
 *.tfvars
+
+__pycache__/
+*.pyc
+.env
+.venv/
+*.pem
+*.key
+kubeconfig*
+actions-runner/

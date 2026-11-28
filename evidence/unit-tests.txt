@@ -1,0 +1,11 @@
+test_health (test_app.TestApplication.test_health) ... ok
+test_home (test_app.TestApplication.test_home) ... ok
+test_not_found (test_app.TestApplication.test_not_found) ... ok
+test_health (test_main.TestApp.test_health) ... ok
+test_not_found (test_main.TestApp.test_not_found) ... ok
+test_root (test_main.TestApp.test_root) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
