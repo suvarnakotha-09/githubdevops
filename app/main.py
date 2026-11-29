@@ -1,7 +1,5 @@
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
-import signal
-import sys
 
 
 def get_response(path):
@@ -31,7 +29,6 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))
     server = HTTPServer(("0.0.0.0", 8080), Handler)
     print("Application running on port 8080", flush=True)
     server.serve_forever()
