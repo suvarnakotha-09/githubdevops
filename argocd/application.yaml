@@ -6,12 +6,19 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/suvarnakotha-09/devops-cicd-lab.git
+    repoURL: https://github.com/suvarnakotha-09/githubdevops.git
     targetRevision: main
     path: webapp
     helm:
       valueFiles:
         - values.yaml
+      parameters:
+        - name: image.repository
+          value: ghcr.io/suvarnakotha-09/githubdevops
+        - name: image.tag
+          value: "sha-b8619b3"
+        - name: image.pullPolicy
+          value: Always
   destination:
     server: https://kubernetes.default.svc
     namespace: gitops-demo
