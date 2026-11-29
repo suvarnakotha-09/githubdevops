@@ -1,0 +1,13 @@
+NAME                          READY   STATUS    RESTARTS   AGE
+pod/webapp-7c86cf55cf-cpp58   1/1     Running   0          84s
+pod/webapp-7c86cf55cf-mds46   1/1     Running   0          3m8s
+
+NAME             TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)   AGE
+service/webapp   ClusterIP   10.96.204.35   <none>        80/TCP    11h
+
+NAME                     READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/webapp   2/2     2            2           11h
+
+NAME                                DESIRED   CURRENT   READY   AGE
+replicaset.apps/webapp-6d65948c96   0         0         0       11h
+replicaset.apps/webapp-7c86cf55cf   2         2         2       3m8s
