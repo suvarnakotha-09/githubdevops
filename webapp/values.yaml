@@ -1,8 +1,8 @@
 replicaCount: 3
 
 image:
-  repository: ghcr.io/suvarnakotha-09/devops-cicd-lab
-  tag: "sha-cf2a797"
+  repository: ghcr.io/suvarnakotha-09/githubdevops
+  tag: "sha-b8619b3"
   pullPolicy: IfNotPresent
 
 service:
