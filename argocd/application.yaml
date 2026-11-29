@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/suvarnakotha-09/devops-cicd-lab.git
+    repoURL: https://github.com/suvarnakotha-09/githubdevops.git
     targetRevision: main
     path: webapp
     helm:

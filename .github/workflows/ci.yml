@@ -114,5 +114,9 @@ jobs:
           fi
           git add webapp/values.yaml
           git commit -m "ci: deploy image sha-${GITHUB_SHA::7} [skip ci]"
-          git pull --rebase
-          git push
+          git fetch origin main
+          if [ "$(git rev-parse FETCH_HEAD)" != "$GITHUB_SHA" ]; then
+            echo "Newer commit detected. Skipping outdated deployment."
+            exit 0
+          fi
+          git push origin HEAD:main
