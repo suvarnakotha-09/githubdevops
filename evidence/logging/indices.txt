@@ -1,0 +1,2 @@
+health status index           uuid                   pri rep docs.count docs.deleted store.size pri.store.size dataset.size
+yellow open   filebeat-8.15.0 odmFQUu8RWC3CFIh6o5lKg   1   1        602            0        1mb            1mb          1mb

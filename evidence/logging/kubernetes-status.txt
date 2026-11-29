@@ -1,0 +1,21 @@
+NAME                                READY   STATUS    RESTARTS   AGE
+pod/elasticsearch-5d7444675-242vs   1/1     Running   0          18m
+pod/filebeat-85tdf                  1/1     Running   0          26m
+pod/filebeat-b6lr7                  1/1     Running   0          26m
+pod/kibana-869d4ddb77-gw2lf         1/1     Running   0          26m
+
+NAME                    TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)    AGE
+service/elasticsearch   ClusterIP   10.96.149.37   <none>        9200/TCP   26m
+service/kibana          ClusterIP   10.96.133.24   <none>        5601/TCP   26m
+
+NAME                      DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR   AGE
+daemonset.apps/filebeat   2         2         2       2            2           <none>          26m
+
+NAME                            READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/elasticsearch   1/1     1            1           26m
+deployment.apps/kibana          1/1     1            1           26m
+
+NAME                                       DESIRED   CURRENT   READY   AGE
+replicaset.apps/elasticsearch-5d7444675    1         1         1       18m
+replicaset.apps/elasticsearch-7886bbd4bb   0         0         0       26m
+replicaset.apps/kibana-869d4ddb77          1         1         1       26m
