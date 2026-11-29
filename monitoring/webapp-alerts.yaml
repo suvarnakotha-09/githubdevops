@@ -1,0 +1,25 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: webapp-alerts
+  namespace: monitoring
+  labels:
+    release: kps
+spec:
+  groups:
+  - name: webapp
+    rules:
+    - alert: WebappReplicasUnavailable
+      expr: kube_deployment_status_replicas_available{namespace="gitops-demo",deployment="webapp"} < 2
+      for: 1m
+      labels:
+        severity: critical
+      annotations:
+        summary: "webapp has fewer than 2 available replicas"
+    - alert: WebappPodRestarting
+      expr: increase(kube_pod_container_status_restarts_total{namespace="gitops-demo"}[10m]) > 2
+      for: 1m
+      labels:
+        severity: warning
+      annotations:
+        summary: "A webapp container restarted more than twice in 10 minutes"

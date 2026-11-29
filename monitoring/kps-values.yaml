@@ -1,0 +1,45 @@
+alertmanager:
+  enabled: false
+
+kubeEtcd:
+  enabled: false
+kubeScheduler:
+  enabled: false
+kubeControllerManager:
+  enabled: false
+kubeProxy:
+  enabled: false
+
+prometheus:
+  prometheusSpec:
+    retention: 2d
+    resources:
+      requests:
+        cpu: 100m
+        memory: 400Mi
+      limits:
+        memory: 800Mi
+    ruleSelectorNilUsesHelmValues: false
+    serviceMonitorSelectorNilUsesHelmValues: false
+
+grafana:
+  resources:
+    requests:
+      memory: 100Mi
+    limits:
+      memory: 250Mi
+
+prometheusOperator:
+  resources:
+    limits:
+      memory: 150Mi
+
+nodeExporter:
+  resources:
+    limits:
+      memory: 50Mi
+
+kube-state-metrics:
+  resources:
+    limits:
+      memory: 100Mi
