@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: ghcr.io/suvarnakotha-09/githubdevops
-  tag: "sha-b8619b3"
+  tag: "sha-637d340"
   pullPolicy: IfNotPresent
 
 service:
