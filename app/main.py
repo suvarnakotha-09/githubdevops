@@ -9,7 +9,7 @@ def get_response(path):
     if path == "/":
         return 200, {
             "message": "Welcome to DevOps CI/CD Pipeline",
-            "version": "1.0"
+            "version": "1.1"
         }
 
     return 404, {"error": "Not found"}

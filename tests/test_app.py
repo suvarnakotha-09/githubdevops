@@ -8,6 +8,7 @@ class TestApplication(unittest.TestCase):
         status, data = get_response("/")
         self.assertEqual(status, 200)
         self.assertIn("message", data)
+        self.assertEqual(data["version"], "1.1")
 
     def test_health(self):
         status, data = get_response("/health")
