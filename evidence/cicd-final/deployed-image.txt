@@ -1,0 +1,1 @@
+ghcr.io/suvarnakotha-09/githubdevops:sha-b8619b3

@@ -14,11 +14,11 @@ spec:
         - values.yaml
       parameters:
         - name: image.repository
-          value: devops-app
+          value: ghcr.io/suvarnakotha-09/githubdevops
         - name: image.tag
-          value: "1.0"
+          value: "sha-b8619b3"
         - name: image.pullPolicy
-          value: Never
+          value: Always
   destination:
     server: https://kubernetes.default.svc
     namespace: gitops-demo
