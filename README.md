@@ -33,7 +33,7 @@ flowchart LR
 | Packaging | Helm chart with dev/prod values, probes, resource limits |
 | CD | Argo CD (auto-sync, self-heal, prune) |
 | Logging | Filebeat, Elasticsearch, Kibana |
-| Monitoring | Prometheus, Grafana (kube-prometheus-stack), alert rules |
+| Monitoring | Prometheus, Grafana (kube-prometheus-stack), alert rules defined |
 | Cluster | kind (1 control plane, 2 workers) |
 
 ## How a change reaches the cluster
