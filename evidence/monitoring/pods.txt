@@ -1,0 +1,8 @@
+NAME                                                  READY   STATUS    RESTARTS   AGE
+kps-grafana-7f54cccdb7-fd9pb                          3/3     Running   0          3m9s
+kps-kube-prometheus-stack-operator-8449d5879d-c7hlm   1/1     Running   0          33m
+kps-kube-state-metrics-6bdccd966c-62b7k               1/1     Running   0          33m
+kps-prometheus-node-exporter-9m7k5                    1/1     Running   0          33m
+kps-prometheus-node-exporter-grh2l                    1/1     Running   0          33m
+kps-prometheus-node-exporter-npf6m                    1/1     Running   0          33m
+prometheus-kps-kube-prometheus-stack-prometheus-0     2/2     Running   0          32m

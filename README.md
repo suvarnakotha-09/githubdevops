@@ -1,5 +1,7 @@
 # End-to-End CI/CD and GitOps on Kubernetes
 
+[![CI](https://github.com/suvarnakotha-09/githubdevops/actions/workflows/ci.yml/badge.svg)](https://github.com/suvarnakotha-09/githubdevops/actions/workflows/ci.yml)
+
 A small Python service, delivered through a full pipeline: every push to `main`
 is tested, built into a container image, scanned, published, and deployed to
 Kubernetes by Argo CD, with centralized logs in Elasticsearch/Kibana.

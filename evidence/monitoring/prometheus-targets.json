@@ -1,0 +1,326 @@
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "up",
+                    "endpoint": "https-metrics",
+                    "instance": "172.18.0.3:10250",
+                    "job": "kubelet",
+                    "metrics_path": "/metrics/cadvisor",
+                    "namespace": "kube-system",
+                    "node": "devops-control-plane",
+                    "service": "kps-kube-prometheus-stack-kubelet"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "container": "kube-state-metrics",
+                    "endpoint": "http",
+                    "instance": "10.244.1.49:8080",
+                    "job": "kube-state-metrics",
+                    "namespace": "monitoring",
+                    "pod": "kps-kube-state-metrics-6bdccd966c-62b7k",
+                    "service": "kps-kube-state-metrics"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "endpoint": "https-metrics",
+                    "instance": "172.18.0.4:10250",
+                    "job": "kubelet",
+                    "metrics_path": "/metrics/cadvisor",
+                    "namespace": "kube-system",
+                    "node": "devops-worker2",
+                    "service": "kps-kube-prometheus-stack-kubelet"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "container": "config-reloader",
+                    "endpoint": "reloader-web",
+                    "instance": "10.244.1.50:8080",
+                    "job": "kps-kube-prometheus-stack-prometheus",
+                    "namespace": "monitoring",
+                    "pod": "prometheus-kps-kube-prometheus-stack-prometheus-0",
+                    "service": "kps-kube-prometheus-stack-prometheus"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "endpoint": "https-metrics",
+                    "instance": "172.18.0.5:10250",
+                    "job": "kubelet",
+                    "metrics_path": "/metrics/cadvisor",
+                    "namespace": "kube-system",
+                    "node": "devops-worker",
+                    "service": "kps-kube-prometheus-stack-kubelet"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "container": "node-exporter",
+                    "endpoint": "http-metrics",
+                    "instance": "172.18.0.5:9100",
+                    "job": "node-exporter",
+                    "namespace": "monitoring",
+                    "pod": "kps-prometheus-node-exporter-9m7k5",
+                    "service": "kps-prometheus-node-exporter"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "endpoint": "https-metrics",
+                    "instance": "172.18.0.5:10250",
+                    "job": "kubelet",
+                    "metrics_path": "/metrics",
+                    "namespace": "kube-system",
+                    "node": "devops-worker",
+                    "service": "kps-kube-prometheus-stack-kubelet"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "container": "coredns",
+                    "endpoint": "http-metrics",
+                    "instance": "10.244.0.2:9153",
+                    "job": "coredns",
+                    "namespace": "kube-system",
+                    "pod": "coredns-559f6c778d-5c5mz",
+                    "service": "kps-kube-prometheus-stack-coredns"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "endpoint": "https-metrics",
+                    "instance": "172.18.0.3:10250",
+                    "job": "kubelet",
+                    "metrics_path": "/metrics/probes",
+                    "namespace": "kube-system",
+                    "node": "devops-control-plane",
+                    "service": "kps-kube-prometheus-stack-kubelet"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "endpoint": "https",
+                    "instance": "172.18.0.3:6443",
+                    "job": "apiserver",
+                    "namespace": "default",
+                    "service": "kubernetes"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "endpoint": "https-metrics",
+                    "instance": "172.18.0.3:10250",
+                    "job": "kubelet",
+                    "metrics_path": "/metrics",
+                    "namespace": "kube-system",
+                    "node": "devops-control-plane",
+                    "service": "kps-kube-prometheus-stack-kubelet"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "container": "kube-prometheus-stack",
+                    "endpoint": "https",
+                    "instance": "10.244.1.48:10250",
+                    "job": "kps-kube-prometheus-stack-operator",
+                    "namespace": "monitoring",
+                    "pod": "kps-kube-prometheus-stack-operator-8449d5879d-c7hlm",
+                    "service": "kps-kube-prometheus-stack-operator"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "endpoint": "https-metrics",
+                    "instance": "172.18.0.4:10250",
+                    "job": "kubelet",
+                    "metrics_path": "/metrics",
+                    "namespace": "kube-system",
+                    "node": "devops-worker2",
+                    "service": "kps-kube-prometheus-stack-kubelet"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "container": "prometheus",
+                    "endpoint": "http-web",
+                    "instance": "10.244.1.50:9090",
+                    "job": "kps-kube-prometheus-stack-prometheus",
+                    "namespace": "monitoring",
+                    "pod": "prometheus-kps-kube-prometheus-stack-prometheus-0",
+                    "service": "kps-kube-prometheus-stack-prometheus"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "endpoint": "https-metrics",
+                    "instance": "172.18.0.5:10250",
+                    "job": "kubelet",
+                    "metrics_path": "/metrics/probes",
+                    "namespace": "kube-system",
+                    "node": "devops-worker",
+                    "service": "kps-kube-prometheus-stack-kubelet"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "container": "node-exporter",
+                    "endpoint": "http-metrics",
+                    "instance": "172.18.0.4:9100",
+                    "job": "node-exporter",
+                    "namespace": "monitoring",
+                    "pod": "kps-prometheus-node-exporter-npf6m",
+                    "service": "kps-prometheus-node-exporter"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "endpoint": "https-metrics",
+                    "instance": "172.18.0.4:10250",
+                    "job": "kubelet",
+                    "metrics_path": "/metrics/probes",
+                    "namespace": "kube-system",
+                    "node": "devops-worker2",
+                    "service": "kps-kube-prometheus-stack-kubelet"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "container": "coredns",
+                    "endpoint": "http-metrics",
+                    "instance": "10.244.0.4:9153",
+                    "job": "coredns",
+                    "namespace": "kube-system",
+                    "pod": "coredns-559f6c778d-bd8ps",
+                    "service": "kps-kube-prometheus-stack-coredns"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "container": "node-exporter",
+                    "endpoint": "http-metrics",
+                    "instance": "172.18.0.3:9100",
+                    "job": "node-exporter",
+                    "namespace": "monitoring",
+                    "pod": "kps-prometheus-node-exporter-grh2l",
+                    "service": "kps-prometheus-node-exporter"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "up",
+                    "container": "grafana",
+                    "endpoint": "http-web",
+                    "instance": "10.244.2.66:3000",
+                    "job": "kps-grafana",
+                    "namespace": "monitoring",
+                    "pod": "kps-grafana-7f54cccdb7-fd9pb",
+                    "service": "kps-grafana"
+                },
+                "value": [
+                    1795960048.074,
+                    "1"
+                ]
+            }
+        ]
+    }
+}

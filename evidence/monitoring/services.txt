@@ -1,0 +1,7 @@
+NAME                                   TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)             AGE
+kps-grafana                            ClusterIP   10.96.72.188   <none>        80/TCP              12m
+kps-kube-prometheus-stack-operator     ClusterIP   10.96.95.244   <none>        443/TCP             12m
+kps-kube-prometheus-stack-prometheus   ClusterIP   10.96.21.200   <none>        9090/TCP,8080/TCP   12m
+kps-kube-state-metrics                 ClusterIP   10.96.118.80   <none>        8080/TCP            12m
+kps-prometheus-node-exporter           ClusterIP   10.96.76.207   <none>        9100/TCP            12m
+prometheus-operated                    ClusterIP   None           <none>        9090/TCP            12m
